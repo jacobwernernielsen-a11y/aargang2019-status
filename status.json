@@ -1,0 +1,223 @@
+{
+ "at": "2026-12-26T18:31+01:00",
+ "unknownStatus": false,
+ "players": [
+  "076dd3",
+  "09b071",
+  "17878a",
+  "1ff723",
+  "2bf449",
+  "2ec11e",
+  "3684d7",
+  "41fcd7",
+  "690105",
+  "73a940",
+  "7ad49c",
+  "84dfd7",
+  "84e819",
+  "8f2429",
+  "9505bc",
+  "a03b96",
+  "a3f445",
+  "aab818",
+  "ac7fdf",
+  "b0d295",
+  "b38211",
+  "ba98b7",
+  "c52f3d",
+  "cba550",
+  "cc9335",
+  "cd20e4",
+  "e514ae",
+  "e55dde",
+  "eaa363",
+  "eec3d4",
+  "f6fd49",
+  "f9b4d5",
+  "fcca19",
+  "fd3623"
+ ],
+ "activities": [
+  {
+   "id": "7387705",
+   "name": "SIF Julecup - C2",
+   "type": "Stævne",
+   "date": "2026-12-27",
+   "start": "13:00",
+   "endDate": "2026-12-27",
+   "end": "14:19",
+   "place": "Arena Himmerland",
+   "selfpay": true,
+   "per": 100,
+   "approx": false,
+   "teams": null,
+   "u": [
+    "cba550",
+    "8f2429",
+    "84e819",
+    "84dfd7",
+    "ac7fdf"
+   ],
+   "j": [],
+   "n": []
+  },
+  {
+   "id": "7387635",
+   "name": "SIF Julecup - C1",
+   "type": "Stævne",
+   "date": "2026-12-27",
+   "start": "13:09",
+   "endDate": "2026-12-27",
+   "end": "14:29",
+   "place": "Arena Himmerland",
+   "selfpay": true,
+   "per": 100,
+   "approx": false,
+   "teams": null,
+   "u": [
+    "cc9335",
+    "ba98b7",
+    "7ad49c",
+    "c52f3d",
+    "e55dde",
+    "3684d7"
+   ],
+   "j": [],
+   "n": []
+  },
+  {
+   "id": "7387614",
+   "name": "SIF-cup - B-hold",
+   "type": "Stævne",
+   "date": "2026-12-27",
+   "start": "15:00",
+   "endDate": "2026-12-27",
+   "end": "16:50",
+   "place": "Arena Himmerland",
+   "selfpay": false,
+   "per": null,
+   "approx": false,
+   "teams": null,
+   "u": [
+    "1ff723",
+    "e514ae",
+    "fcca19",
+    "eaa363",
+    "a3f445"
+   ],
+   "j": [],
+   "n": []
+  },
+  {
+   "id": "7359973",
+   "name": "Hadsund Indoor Cup 2027",
+   "type": "Stævne",
+   "date": "2027-01-09",
+   "start": "09:00",
+   "endDate": "2027-01-09",
+   "end": "12:00",
+   "place": "Hadsund Hallerne",
+   "selfpay": true,
+   "per": 70,
+   "approx": true,
+   "teams": 1,
+   "u": [
+    "1ff723",
+    "e514ae",
+    "9505bc",
+    "fcca19",
+    "41fcd7",
+    "b0d295",
+    "3684d7"
+   ],
+   "j": [
+    "e55dde"
+   ],
+   "n": [
+    "84e819",
+    "84dfd7",
+    "ac7fdf",
+    "b38211"
+   ]
+  },
+  {
+   "id": "7346014",
+   "name": "Airpitch stævne",
+   "type": "Stævne",
+   "date": "2027-01-30",
+   "start": "10:00",
+   "endDate": "2027-01-30",
+   "end": "12:00",
+   "place": "LKB Gistrup",
+   "selfpay": false,
+   "per": null,
+   "approx": false,
+   "teams": null,
+   "u": [],
+   "j": [
+    "1ff723",
+    "9505bc",
+    "fcca19",
+    "a03b96",
+    "eaa363",
+    "ba98b7",
+    "ac7fdf",
+    "b0d295",
+    "2ec11e"
+   ],
+   "n": [
+    "41fcd7",
+    "84dfd7",
+    "09b071"
+   ]
+  },
+  {
+   "id": "7359966",
+   "name": "Frønsecup 2027 - Østervrå",
+   "type": "Stævne",
+   "date": "2027-02-07",
+   "start": "09:00",
+   "endDate": "2027-02-07",
+   "end": "12:00",
+   "place": "Østervrå",
+   "selfpay": true,
+   "per": null,
+   "approx": false,
+   "teams": null,
+   "u": [],
+   "j": [
+    "fcca19",
+    "a03b96",
+    "eaa363",
+    "84dfd7",
+    "ac7fdf",
+    "b0d295"
+   ],
+   "n": [
+    "9505bc",
+    "3684d7"
+   ]
+  },
+  {
+   "id": "7334729",
+   "name": "Vildbjerg Cup 2027",
+   "type": "Andet",
+   "date": "2027-07-29",
+   "start": "12:00",
+   "endDate": "2027-08-01",
+   "end": "13:00",
+   "place": "Vildbjerg",
+   "selfpay": false,
+   "per": null,
+   "approx": false,
+   "teams": null,
+   "u": [
+    "fcca19"
+   ],
+   "j": [],
+   "n": [
+    "9505bc"
+   ]
+  }
+ ]
+}
