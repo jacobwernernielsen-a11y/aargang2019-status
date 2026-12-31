@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:09+01:00",
+ "at": "2026-12-31T17:07+01:00",
  "unknownStatus": false,
  "players": [
   "076dd3",
@@ -39,79 +39,6 @@
  ],
  "activities": [
   {
-   "id": "7387705",
-   "name": "SIF Julecup - C2",
-   "type": "Stævne",
-   "date": "2026-12-27",
-   "start": "13:00",
-   "endDate": "2026-12-27",
-   "end": "14:19",
-   "place": "Arena Himmerland",
-   "selfpay": true,
-   "per": 100,
-   "approx": false,
-   "teams": null,
-   "u": [
-    "cba550",
-    "8f2429",
-    "84e819",
-    "84dfd7",
-    "ac7fdf",
-    "076dd3"
-   ],
-   "j": [],
-   "n": [
-    "fcca19"
-   ]
-  },
-  {
-   "id": "7387635",
-   "name": "SIF Julecup - C1",
-   "type": "Stævne",
-   "date": "2026-12-27",
-   "start": "13:09",
-   "endDate": "2026-12-27",
-   "end": "14:29",
-   "place": "Arena Himmerland",
-   "selfpay": true,
-   "per": 100,
-   "approx": false,
-   "teams": null,
-   "u": [
-    "cc9335",
-    "ba98b7",
-    "7ad49c",
-    "c52f3d",
-    "e55dde",
-    "3684d7"
-   ],
-   "j": [],
-   "n": []
-  },
-  {
-   "id": "7387614",
-   "name": "SIF-cup - B-hold",
-   "type": "Stævne",
-   "date": "2026-12-27",
-   "start": "15:00",
-   "endDate": "2026-12-27",
-   "end": "16:50",
-   "place": "Arena Himmerland",
-   "selfpay": false,
-   "per": null,
-   "approx": false,
-   "teams": null,
-   "u": [
-    "1ff723",
-    "e514ae",
-    "fcca19",
-    "eaa363",
-    "a3f445"
-   ],
-   "j": [],
-   "n": []
-  },
-  {
    "id": "7359973",
    "name": "Hadsund Indoor Cup 2027",
    "type": "Stævne",
@@ -131,6 +58,7 @@
     "fcca19",
     "cc9335",
     "a03b96",
+    "cba550",
     "41fcd7",
     "ba98b7",
     "84dfd7",
